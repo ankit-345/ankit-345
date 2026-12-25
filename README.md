@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @ankit-345
 - 👀 I’m interested in building projects
-- 🌱 I’m currently learning redux, react-router-dom
-- 💞️ I’m looking to collaborate on open source contributions
 - 📫 How to reach me https://www.linkedin.com/in/ankit-maurya-4a8662167/
 
 <!---
